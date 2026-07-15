@@ -1,0 +1,24 @@
+{
+  "name": "Tech World - Premium Gadgets Store",
+  "short_name": "Tech World",
+  "description": "Discover high-end gadgets, computer hardware, and mobile accessories at the most attractive discounted prices.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#F44336",
+  "theme_color": "#F44336",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "image/Untitled - July 14, 2026 at 22.13.00.jpeg",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "image/Untitled - July 14, 2026 at 22.13.00.jpeg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
